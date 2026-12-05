@@ -6,6 +6,12 @@ Credit card fraud is a major challenge in digital financial transactions. Fraudu
 
 The system uses transaction-related features and a trained Extra Trees classifier to distinguish between legitimate and fraudulent transactions. A web application built with Streamlit allows users to upload transaction data, generate predictions, and download the prediction results.
 
+
+## Live Application
+
+**Application URL:** https://card-fraud-detection-systems.streamlit.app/
+
+
 ## Objectives
 
 - Analyze credit card transaction data to understand fraudulent and legitimate transaction patterns.
